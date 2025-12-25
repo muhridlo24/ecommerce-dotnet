@@ -1,0 +1,66 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Text;
+using System.Windows.Forms;
+using ecommerce.Models;
+
+namespace ecommerce.Forms
+{
+    public partial class ProductForm : Form
+    {
+        private List<Product> _products;
+
+        public ProductForm()
+        {
+            InitializeComponent();
+            LoadProducts();
+            SetupGrid();
+        }
+
+        private void LoadProducts()
+        {
+            // Dummy data for demonstration
+            _products = new List<Product>
+            {
+                new Product { Id = 1, Name = "Product A", Price = 10.0m, Stock = 100 },
+                new Product { Id = 2, Name = "Product B", Price = 20.0m, Stock = 50 },
+                new Product { Id = 3, Name = "Product C", Price = 15.5m, Stock = 75 }
+            };
+        }
+
+        private void SetupGrid()
+        {
+            dataGridView1.AutoGenerateColumns = false;
+            dataGridView1.DataSource = _products;
+
+            dataGridView1.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                DataPropertyName = "Id",
+                Name = "Id"
+            });
+            dataGridView1.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                DataPropertyName = "Name",
+                Name = "Name"
+            });
+            dataGridView1.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                DataPropertyName = "Price",
+                Name = "Price"
+            });
+            dataGridView1.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                DataPropertyName = "Stock",
+                Name = "Stock"
+            });
+
+            //dataGridView1.Columns["Id"].HeaderText = "Product ID";
+            //dataGridView1.Columns["Name"].HeaderText = "Product Name";
+            //dataGridView1.Columns["Price"].HeaderText = "Price";
+            //dataGridView1.Columns["Stock"].HeaderText = "Stock Quantity";
+        }
+    }
+}

@@ -1,0 +1,67 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Kalventis\\ecommerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ecommerce\\ecommerce.csproj|e:\\kalventis\\ecommerce\\ecommerce\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ecommerce\\ecommerce.csproj|solutionrelative:ecommerce\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD2AA2E1-31BD-4865-86B7-7EB56B4B0CA4}|ecommerce\\ecommerce.csproj|E:\\Kalventis\\ecommerce\\ecommerce\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CD2AA2E1-31BD-4865-86B7-7EB56B4B0CA4}|ecommerce\\ecommerce.csproj|solutionrelative:ecommerce\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ecommerce\\ecommerce.csproj|e:\\kalventis\\ecommerce\\ecommerce\\ecommerce.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ecommerce\\ecommerce.csproj|solutionrelative:ecommerce\\ecommerce.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "E:\\Kalventis\\ecommerce\\ecommerce\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "ecommerce\\Forms\\LoginForm.cs",
+              "ToolTip": "E:\\Kalventis\\ecommerce\\ecommerce\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "ecommerce\\Forms\\LoginForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:16:18.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "E:\\Kalventis\\ecommerce\\ecommerce\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "ecommerce\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\Muhammad Ridlo\\OneDrive\\project\\ecommerce\\ecommerce\\Forms\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:16:12.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ecommerce",
+              "DocumentMoniker": "E:\\Kalventis\\ecommerce\\ecommerce\\ecommerce.csproj",
+              "RelativeDocumentMoniker": "ecommerce\\ecommerce.csproj",
+              "ToolTip": "E:\\Kalventis\\ecommerce\\ecommerce\\ecommerce.csproj",
+              "RelativeToolTip": "ecommerce\\ecommerce.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-25T01:15:16.801Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

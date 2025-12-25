@@ -1,0 +1,89 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Text;
+using System.Windows.Forms;
+using ecommerce.Models;
+
+namespace ecommerce.Forms
+{
+    public partial class ProductForm : Form
+    {
+        private List<Product> _products;
+
+        public ProductForm()
+        {
+            InitializeComponent();
+
+            // Prevent runtime-only initialization from running inside the WinForms designer.
+            if (LicenseManager.UsageMode == LicenseUsageMode.Designtime)
+                return;
+
+            LoadProducts();
+            SetupGrid();
+        }
+
+        private void LoadProducts()
+        {
+            // Dummy data for demonstration
+            _products = new List<Product>
+            {
+                new Product { Id = 1, Name = "Product A", Price = 10.0m, Stock = 100 },
+                new Product { Id = 2, Name = "Product B", Price = 20.0m, Stock = 50 },
+                new Product { Id = 3, Name = "Product C", Price = 15.5m, Stock = 75 }
+            };
+        }
+
+        private void SetupGrid()
+        {
+            // Ensure we have a products list
+            if (_products == null)
+                _products = new List<Product>();
+
+            // Prepare columns before binding and ensure a clean state.
+            dataGridView1.AutoGenerateColumns = false;
+            dataGridView1.Columns.Clear();
+
+            dataGridView1.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                DataPropertyName = nameof(Product.Id),
+                Name = "Id",
+                HeaderText = "Product ID",
+                ValueType = typeof(int),
+                ReadOnly = true
+            });
+            dataGridView1.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                DataPropertyName = nameof(Product.Name),
+                Name = "Name",
+                HeaderText = "Product Name",
+                ValueType = typeof(string),
+                ReadOnly = true
+            });
+            dataGridView1.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                DataPropertyName = nameof(Product.Price),
+                Name = "Price",
+                HeaderText = "Price",
+                ValueType = typeof(decimal),
+                ReadOnly = true,
+                DefaultCellStyle = { Format = "C2" }
+            });
+            dataGridView1.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                DataPropertyName = nameof(Product.Stock),
+                Name = "Stock",
+                HeaderText = "Stock",
+                ValueType = typeof(int),
+                ReadOnly = true
+            });
+
+            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+
+            // Bind after configuring columns so they are used for display.
+            dataGridView1.DataSource = new BindingList<Product>(_products);
+        }
+    }
+}
